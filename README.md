@@ -454,5 +454,6 @@ All Leetcode Question
 | [0181-employees-earning-more-than-their-managers](https://github.com/Akashsky123/Leetcode/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/Akashsky123/Leetcode/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/Akashsky123/Leetcode/tree/master/0183-customers-who-never-order) |
+| [0196-delete-duplicate-emails](https://github.com/Akashsky123/Leetcode/tree/master/0196-delete-duplicate-emails) |
 | [1045-customers-who-bought-all-products](https://github.com/Akashsky123/Leetcode/tree/master/1045-customers-who-bought-all-products) |
 <!---LeetCode Topics End-->
