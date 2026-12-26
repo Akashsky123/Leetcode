@@ -80,6 +80,7 @@ All Leetcode Question
 | [0042-trapping-rain-water](https://github.com/Akashsky123/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Akashsky123/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Akashsky123/Leetcode/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/Akashsky123/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Akashsky123/Leetcode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Akashsky123/Leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Akashsky123/Leetcode/tree/master/0053-maximum-subarray) |
@@ -126,6 +127,7 @@ All Leetcode Question
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Akashsky123/Leetcode/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/Akashsky123/Leetcode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/Akashsky123/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Akashsky123/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0212-word-search-ii](https://github.com/Akashsky123/Leetcode/tree/master/0212-word-search-ii) |
@@ -200,6 +202,7 @@ All Leetcode Question
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Akashsky123/Leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Akashsky123/Leetcode/tree/master/0050-powx-n) |
 | [0096-unique-binary-search-trees](https://github.com/Akashsky123/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0415-add-strings](https://github.com/Akashsky123/Leetcode/tree/master/0415-add-strings) |
